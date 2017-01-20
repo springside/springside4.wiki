@@ -1,7 +1,7 @@
 ## Introduction
 SpringSide是以Spring Framework为核心的，Pragmatic风格的JavaEE应用参考示例，是JavaEE世界中的主流技术选型，最佳实践的总结与演示。
 
-当前阶段，主要精力在SpringSide-Utils的打造上
+当前阶段，主要精力在[SpringSide-Utils](wiki/SpringSide-Utils-Overview)的打造上。
 
 ## Important Resource
 * [SpringSide4.0文档](Home4.0) 纳闷原来的文档去哪里的请戳这里！！
@@ -10,7 +10,7 @@ SpringSide是以Spring Framework为核心的，Pragmatic风格的JavaEE应用参
 ## Complete Reference
 
 ###General Library
-* [Utils OverView](wiki/General-Utilizes),[High-Performance-Utils](wiki/High-Performance-Utils)
+* [SpringSide-Utils-Overview](wiki/SpringSide-Utils-Overview),[High-Performance-Utils](wiki/High-Performance-Utils)
 * [Base-Utils](wiki/Base-Utils), [Text](wiki/Text), [Date](wiki/Date),[Collection](wiki/Collection)
 * [Concurrency](wiki/Concurrency), [Reflection](wiki/Reflection), [IO](wiki/IO), [Other-Utils](wiki/)
 * [Spring](wiki/Spring), [JSON/JAXB](wiki/Serialize), [Logging](wiki/Log)
