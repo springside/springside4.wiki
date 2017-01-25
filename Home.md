@@ -1,11 +1,20 @@
 ## Introduction
 SpringSide是以Spring Framework为核心的，Pragmatic风格的JavaEE应用参考示例，是JavaEE世界中的主流技术选型，最佳实践的总结与演示。
 
-当前阶段，主要精力在[SpringSide-Utils](wiki/SpringSide-Utils-Overview)的打造上。
+当前阶段，主要精力在[SpringSide-Utils](wiki/SpringSide-Utils-Overview)的打造上，已发布在Maven中央库。
+
+```
+<dependency>
+    <groupId>io.springside</groupId>
+    <artifactId>springside-utils</artifactId>
+    <version>5.0.0-RC1</version>
+</dependency>
+```
 
 ## Important Resource
 * [SpringSide4.0文档](Home4.0) 纳闷原来的文档去哪里的请戳这里！！
 * [江南白衣的博客](http://calvin1978.blogcn.com)
+
 
 ## Complete Reference
 
